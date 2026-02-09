@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/my-pc/Desktop/monitor-jenkins-test/src/app/page.jsx"],"sourcesContent":["import { useState } from 'react';\n \nfunction Header({ title }) {\n  return <h1>{title ? title : 'Default title'}</h1>;\n}\n \nexport default function HomePage() {\n  const names = ['Ada Lovelace', 'Grace Hopper', 'Margaret Hamilton'];\n \n  const [likes, setLikes] = useState(0);\n \n  function handleClick() {\n    setLikes(likes + 1);\n  }\n \n  return (\n    <div>\n      <Header title=\"Develop. Preview. Ship.\" />\n      <ul>\n        {names.map((name) => (\n          <li key={name}>{name}</li>\n        ))}\n      </ul>\n \n      <button onClick={handleClick}>Like ({likes})</button>\n    </div>\n  );\n}"],"names":[],"mappings":";;;;;AAAA;;;AAEA,SAAS,OAAO,EAAE,KAAK,EAAE;IACvB,qBAAO,uRAAC;kBAAI,QAAQ,QAAQ;;;;;;AAC9B;AAEe,SAAS;IACtB,MAAM,QAAQ;QAAC;QAAgB;QAAgB;KAAoB;IAEnE,MAAM,CAAC,OAAO,SAAS,GAAG,IAAA,0PAAQ,EAAC;IAEnC,SAAS;QACP,SAAS,QAAQ;IACnB;IAEA,qBACE,uRAAC;;0BACC,uRAAC;gBAAO,OAAM;;;;;;0BACd,uRAAC;0BACE,MAAM,GAAG,CAAC,CAAC,qBACV,uRAAC;kCAAe;uBAAP;;;;;;;;;;0BAIb,uRAAC;gBAAO,SAAS;;oBAAa;oBAAO;oBAAM;;;;;;;;;;;;;AAGjD"}}]
+}
